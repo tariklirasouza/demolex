@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demolex Entulhos</title>
+<meta name="claude:search" content="Landing page de aluguel de caçamba de entulho de 5 m³, com botão de pedido pelo WhatsApp. Mostra fotos reais das caçambas verde e amarelo, diferenciais, preços por tipo de material, como funciona, avaliações do Google e um caminhão animado passando numa estrada entre as seções. Página de vendas, site de empresa local de remoção de entulho.">
+<meta name="description" content="Aluguel de caçamba de entulho 5 m³ em Cariacica, Vila Velha e Viana. Caçambas novas, resposta em até 3 minutos, empresa licenciada e descarte em local apropriado.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+  --verde:#0e6b3a;--verde2:#0a4f2b;--amarelo:#f5c518;--amarelo2:#e0ae00;
+  --bg:light-dark(#ffffff,#0b1a12);--bg2:light-dark(#f4f6f1,#11241a);--ink:light-dark(#10201a,#eef3ef);--mute:light-dark(#4a5a52,#a9b8ae);--line:light-dark(#dfe5df,#22382b);--card:light-dark(#ffffff,#132a1e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:Archivo,Impact,system-ui,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(30px,4.2vw,48px);font-weight:900;letter-spacing:-.01em}
+h3{font-size:19px;font-weight:800}
+p{margin:0}
+.band{padding-block:clamp(48px,7vw,96px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.lead{font-size:17px;color:var(--mute);max-width:62ch;margin-top:14px}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:14px 24px;border-radius:999px;background:var(--amarelo);color:#10201a;font:800 17px/1.1 Archivo,system-ui,sans-serif;text-decoration:none;box-shadow:0 6px 0 var(--amarelo2);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(2px);box-shadow:0 4px 0 var(--amarelo2)}
+.btn:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.btn svg{width:22px;height:22px;flex:none}
+.btn.verde{background:var(--verde);color:#fff;box-shadow:0 6px 0 var(--verde2)}
+
+/* topo */
+header{position:sticky;top:0;z-index:20;background:var(--verde2);color:#fff;padding-inline:max(5vw,16px)}
+header .wrap{display:flex;align-items:center;gap:20px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
+.logo b{font:900 22px/1 Archivo,sans-serif;letter-spacing:.02em}
+.logo small{display:block;font:600 13px/1 Manrope,sans-serif;color:var(--amarelo);margin-top:3px}
+.logo svg{width:38px;height:30px}
+nav{display:flex;gap:22px;font-weight:600;font-size:15px}
+nav a{text-decoration:none;opacity:.9}nav a:hover{opacity:1;color:var(--amarelo)}
+header .btn{min-height:44px;padding:10px 18px;font-size:15px;box-shadow:none}
+@media(max-width:860px){nav{display:none}}
+@media(max-width:420px){header .btn span{display:none}header .btn{padding:10px 13px}}
+
+/* hero */
+.hero{position:relative;color:#fff;padding-inline:max(5vw,16px);overflow:hidden;background:#0a2e1a;min-height:min(calc(100svh - 68px),780px);display:grid;align-items:center}
+.hero .bg{position:absolute;top:0;right:0;width:58%;height:100%;object-fit:cover;object-position:50% 64%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0a2e1a 0 42%,rgba(10,46,26,.75) 46%,rgba(10,46,26,.25) 54%,rgba(10,46,26,0) 62%),linear-gradient(0deg,rgba(10,46,26,.35),transparent 30%)}
+.hero .wrap{position:relative;z-index:1;width:100%;padding-block:clamp(48px,7vw,96px)}
+.hero .wrap>div{max-width:620px}
+.tag{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);padding:7px 14px;border-radius:999px;font-weight:700;font-size:14px}
+.tag i{width:9px;height:9px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 4px rgba(74,222,128,.25)}
+.hero h1{font-size:clamp(40px,6.2vw,76px);font-weight:900;margin:20px 0 0;letter-spacing:-.02em;line-height:.98}
+.hero h1 mark{background:var(--amarelo);color:#10201a;padding:0 .14em;border-radius:6px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.hero .sub{font-size:clamp(17px,1.6vw,19px);margin-top:20px;max-width:54ch;color:#e1efe6}
+.hero .acoes{display:flex;flex-wrap:wrap;gap:16px 22px;align-items:center;margin-top:30px}
+.prova{display:flex;align-items:center;gap:10px;font-size:15px;color:#e1efe6}
+.prova .est{color:var(--amarelo);font-size:20px;letter-spacing:1px}
+.prova b{color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.chips span{font-size:14px;font-weight:700;background:var(--verde2);padding:6px 12px;border-radius:8px}
+.selos{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.selos div{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:10px 14px;font-size:14px;font-weight:600;line-height:1.25}
+.selos b{font:900 24px/1 Archivo,sans-serif;color:var(--amarelo)}
+@media(max-width:860px){.hero .bg{width:100%;object-position:50% 62%}.hero::after{background:linear-gradient(0deg,rgba(10,46,26,.96) 0%,rgba(10,46,26,.82) 55%,rgba(10,46,26,.5) 100%)}}
+
+/* localização */
+.local .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,4vw,56px);align-items:center}
+@media(max-width:860px){.local .wrap{grid-template-columns:minmax(0,1fr)}}
+.info{display:grid;gap:22px;margin-top:28px}
+.info h3{font-size:15px;font-family:Manrope,sans-serif;font-weight:800;color:var(--mute);margin-bottom:6px}
+.info address{font-style:normal;font-size:17px;font-weight:600}
+.horas{display:grid;grid-template-columns:auto auto;justify-content:start;gap:6px 28px;font-size:16px}
+.horas b{font-family:Archivo,sans-serif}
+.horas .fe{color:var(--mute);font-weight:600}
+.agora{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:14px;padding:6px 12px;border-radius:999px;background:var(--bg2);margin-top:10px}
+.agora i{width:9px;height:9px;border-radius:50%;background:#9aa39e}
+.agora.on i{background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.22)}
+.mapa{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);aspect-ratio:4/3;background:#e8e4dc}
+.mapa img{width:100%;height:100%;object-fit:cover}
+.mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:3;background:#e8e4dc}
+.pino{position:absolute;left:50%;top:50%;transform:translate(-50%,-100%);display:grid;justify-items:center}
+.pino span{background:var(--verde2);color:#fff;font:800 14px/1.2 Archivo,sans-serif;padding:8px 12px;border-radius:10px;white-space:nowrap;box-shadow:0 8px 18px rgba(0,0,0,.25)}
+.pino svg{width:40px;height:50px;margin-top:4px;filter:drop-shadow(0 4px 4px rgba(0,0,0,.3))}
+.mapa .rota{position:absolute;left:16px;bottom:16px;min-height:46px;padding:10px 18px;font-size:15px}
+.mapa small{position:absolute;right:0;bottom:0;background:rgba(255,255,255,.85);color:#333;font-size:11px;padding:2px 6px}
+
+/* diferenciais */
+.difs{background:var(--bg)}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:40px}
+@media(max-width:980px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.grid4{grid-template-columns:minmax(0,1fr)}}
+.dif{background:var(--bg2);border-radius:20px;padding:26px 22px}
+.dif .ic{width:54px;height:54px;border-radius:14px;background:var(--verde);display:grid;place-items:center;margin-bottom:18px}
+.dif .ic svg{width:28px;height:28px;stroke:var(--amarelo);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.dif p{color:var(--mute);margin-top:8px;font-size:15.5px}
+.dif .big{font:900 38px/1 Archivo,sans-serif;color:var(--verde);margin-bottom:6px}
+:root[data-theme=dark] .dif .big{color:var(--amarelo)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .dif .big{color:var(--amarelo)}}
+
+/* estrada com caminhão */
+.estrada{position:relative;height:112px;background:linear-gradient(var(--bg) 0 64%,#2b2f2d 64% 100%);overflow:hidden}
+.estrada::before{content:"";position:absolute;left:0;right:0;top:64%;height:3px;background:#9aa39e}
+.estrada::after{content:"";position:absolute;left:0;right:0;top:calc(64% + 19px);height:3px;background:repeating-linear-gradient(90deg,var(--amarelo) 0 18px,transparent 18px 36px)}
+#cena{position:absolute;inset:0;width:100%;height:100%;z-index:2;overflow:visible}
+#cena .roda{transform-box:fill-box;transform-origin:center;animation:gira .55s linear infinite paused}
+#cena .corpo{animation:pula .5s ease-in-out infinite paused}
+#cena .fum{transform-box:fill-box;transform-origin:center;animation:fum 1.4s ease-out infinite;visibility:hidden}
+#cena .fum:nth-of-type(2){animation-delay:.45s}#cena .fum:nth-of-type(3){animation-delay:.9s}
+#cena.mov .roda,#cena.mov .corpo{animation-play-state:running}
+#cena.mov .fum{visibility:visible}
+@keyframes pula{0%,100%{transform:translateY(0)}50%{transform:translateY(-1.4px)}}
+@keyframes gira{to{transform:rotate(360deg)}}
+@keyframes fum{0%{transform:translate(0,0) scale(.5);opacity:.55}100%{transform:translate(-26px,-14px) scale(1.6);opacity:0}}
+
+/* como funciona */
+.passos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:44px;position:relative}
+.passos::before{content:"";position:absolute;top:30px;left:6%;right:6%;border-top:3px dashed var(--line)}
+.passo{position:relative;text-align:left}
+.passo .n{width:60px;height:60px;border-radius:50%;background:var(--amarelo);color:#10201a;display:grid;place-items:center;border:5px solid var(--bg);margin-bottom:16px}
+.passo .n svg{width:26px;height:26px;fill:none;stroke:#10201a;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.passo p{color:var(--mute);margin-top:6px;font-size:15.5px}
+@media(max-width:900px){.passos{grid-template-columns:repeat(2,minmax(0,1fr))}.passos::before{display:none}}
+@media(max-width:480px){.passos{grid-template-columns:minmax(0,1fr)}}
+
+/* preços */
+.precos{background:var(--verde2);color:#fff}
+.precos .lead{color:#cfe3d6}
+.pgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.1fr);gap:18px;margin-top:40px;align-items:stretch}
+@media(max-width:980px){.pgrid{grid-template-columns:minmax(0,1fr)}}
+.preco{background:#fff;color:#10201a;border-radius:22px;padding:28px 26px;display:flex;flex-direction:column}
+.preco.dest{background:var(--amarelo)}
+.preco .tit{font:800 15px/1.2 Manrope,sans-serif;color:#3c4a42}
+.preco .val{font:900 clamp(48px,5vw,62px)/1 Archivo,sans-serif;margin:12px 0 4px;color:var(--verde2)}
+.preco .val small{font-size:20px;font-weight:800}
+.preco .por{font-weight:700;font-size:15px}
+.preco ul{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:8px;font-size:15px}
+.preco li{display:flex;gap:9px}
+.preco li::before{content:"";flex:none;width:18px;height:18px;margin-top:3px;border-radius:50%;background:var(--verde) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/12px no-repeat}
+.extras{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:22px;padding:26px;display:grid;gap:14px;align-content:start}
+.extras div{display:flex;justify-content:space-between;gap:14px;border-bottom:1px dashed rgba(255,255,255,.2);padding-bottom:12px;font-size:15.5px}
+.extras div:last-of-type{border:0;padding:0}
+.extras b{color:var(--amarelo);white-space:nowrap;font-family:Archivo,sans-serif}
+.extras .pag{font-size:14.5px;color:#cfe3d6;margin-top:4px}
+.preco .btn{margin-top:auto;align-self:flex-start}
+.preco .espaco{flex:1;min-height:20px}
+
+/* pode / não pode */
+.pn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:40px}
+@media(max-width:760px){.pn{grid-template-columns:minmax(0,1fr)}}
+.lista{border-radius:22px;padding:28px 26px;background:var(--bg2)}
+.lista h3{display:flex;align-items:center;gap:10px}
+.lista h3 i{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-style:normal;color:#fff;font-size:18px}
+.lista.sim h3 i{background:var(--verde)}.lista.nao h3 i{background:#c2362b}
+.lista ul{margin:16px 0 0;padding-left:20px;display:grid;gap:6px}
+.lista .obs{margin-top:14px;font-size:14.5px;color:var(--mute)}
+
+/* galeria */
+.galeria{background:var(--bg2)}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:40px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:18px;aspect-ratio:3/4}
+.gal .pano{grid-column:1/-1;aspect-ratio:auto;height:clamp(160px,24vw,320px)}
+@media(max-width:640px){.gal{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.gal img:nth-child(4){grid-column:1/-1;aspect-ratio:4/3}}
+
+/* avaliações */
+.topo-av{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px}
+.nota{display:flex;align-items:center;gap:14px;background:var(--bg2);border-radius:16px;padding:14px 20px}
+.nota b{font:900 44px/1 Archivo,sans-serif;color:var(--verde)}
+.nota .est{color:var(--amarelo2);font-size:20px;letter-spacing:2px}
+.nota span{font-size:14px;color:var(--mute);display:block}
+.avs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+@media(max-width:980px){.avs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.avs{grid-template-columns:minmax(0,1fr)}}
+.av{border:1px solid var(--line);border-radius:20px;padding:24px;background:var(--card);display:flex;flex-direction:column;gap:14px}
+.av .est{color:var(--amarelo2);letter-spacing:2px}
+.av q{font-size:16.5px;font-weight:600;quotes:"\201C" "\201D"}
+.av .quem{display:flex;align-items:center;gap:12px;margin-top:auto;font-size:14.5px}
+.av .quem i{width:40px;height:40px;border-radius:50%;background:var(--verde);color:#fff;display:grid;place-items:center;font:800 16px Archivo,sans-serif;font-style:normal;flex:none}
+.av .quem span{display:block;color:var(--mute);font-size:13px}
+
+/* faq */
+.faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 28px;margin-top:36px}
+@media(max-width:760px){.faq{grid-template-columns:minmax(0,1fr)}}
+.faq div{border-top:2px solid var(--line);padding-top:16px}
+.faq p{color:var(--mute);margin-top:6px;font-size:15.5px}
+
+/* cta final */
+.final{background:var(--amarelo);color:#10201a;text-align:center;position:relative;overflow:hidden}
+.final h2{font-size:clamp(34px,5vw,60px)}
+.final p{font-size:18px;max-width:52ch;margin:16px auto 30px;font-weight:600}
+.final .btn{background:var(--verde);color:#fff;box-shadow:0 6px 0 var(--verde2);font-size:19px;min-height:60px;padding:16px 30px}
+.final .resp{margin-top:18px;font-size:15px;font-weight:700}
+
+footer{background:#07170e;color:#c7d6cc;font-size:15px;padding-inline:max(5vw,16px)}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:30px;padding-block:52px 30px}
+@media(max-width:860px){footer .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:480px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
+footer h4{color:#fff;font:800 15px Archivo,sans-serif;margin:0 0 10px}
+footer a{color:var(--amarelo)}
+footer .base{border-top:1px solid #1d3326;padding-block:18px;font-size:13.5px;color:#8fa597;max-width:1240px;margin-inline:auto}
+
+/* botão flutuante */
+.zap{position:fixed;right:18px;bottom:18px;z-index:30;width:62px;height:62px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.3)}
+.zap svg{width:34px;height:34px;fill:#fff}
+.zap::after{content:"";position:absolute;inset:0;border-radius:50%;border:3px solid #25d366;animation:pulso 2s ease-out infinite}
+@keyframes pulso{from{transform:scale(1);opacity:.8}to{transform:scale(1.5);opacity:0}}
+
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#topo" aria-label="Demolex Entulhos, início">
+      <svg viewBox="0 0 38 30" aria-hidden="true"><path d="M2 6h34l-5 20H7z" fill="#f5c518"/><path d="M2 6h34l-1.6 6.5H3.6z" fill="#1a8a4c"/><path d="M2 6h34" stroke="#fff" stroke-width="2"/></svg>
+      <div><b>DEMOLEX</b><small>Entulhos</small></div>
+    </a>
+    <nav aria-label="Seções">
+      <a href="#como">Como funciona</a>
+      <a href="#precos">Preços</a>
+      <a href="#fotos">Fotos</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#local">Localização</a>
+    </nav>
+    <a class="btn zapbtn" href="#" data-msg="Olá! Quero alugar uma caçamba."><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-zap"/></svg><span>Pedir caçamba</span></a>
+  </div>
+</header>
+
+<main id="topo">
+
+<section class="hero">
+  <img class="bg" src="img/hero.webp" alt="Caçamba verde e amarela da Demolex entregue em frente a uma casa" width="1200" height="1600" fetchpriority="high">
+  <div class="wrap">
+    <div>
+      <span class="tag"><i></i>Atendimento agora no WhatsApp</span>
+      <h1>Caçamba nova na sua obra, <mark>sem dor de cabeça.</mark></h1>
+      <p class="sub">Aluguel de caçamba de entulho de 5 m³ em Cariacica, Vila Velha e Viana. Nossa equipe responde em até 3 minutos. Nós cobrimos a caçamba para não sujar a sua rua e levamos o entulho para descarte em local apropriado.</p>
+      <div class="acoes">
+        <a class="btn zapbtn" href="#" data-msg="Olá! Quero alugar uma caçamba. Pode me passar o valor?"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-zap"/></svg>Quero minha caçamba</a>
+        <div class="prova"><span class="est" aria-hidden="true">★★★★★</span><span><b>5,0 no Google</b></span></div>
+      </div>
+      <div class="selos"><div><b>3 min</b>tempo de resposta<br>no WhatsApp</div><div><b>R$ 0</b>de sinal: paga<br>só na entrega</div></div>
+      <div class="chips"><span>Cariacica</span><span>Vila Velha</span><span>Viana</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band difs" aria-labelledby="t-difs">
+  <div class="wrap">
+    <h2 id="t-difs">Por que a obra fica mais tranquila com a Demolex</h2>
+    <p class="lead">Quem já alugou caçamba sabe: o problema é esperar resposta, receber caçamba velha e ficar com a rua suja. Aqui é diferente.</p>
+    <div class="grid4">
+      <div class="dif"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 7h18l-3 12H6z"/><path d="M3 7l1-3h16l1 3"/><path d="M9 11v4M15 11v4"/></svg></div><h3>Caçambas novas e limpas</h3><p>Equipamento novo, pintado e conservado. Chega bonito na frente da sua casa ou obra.</p></div>
+      <div class="dif"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg></div><h3>Resposta em até 3 minutos</h3><p>Chamou no WhatsApp, recebeu o valor. Sem ficar esperando retorno que nunca vem.</p></div>
+      <div class="dif"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div><h3>Licenciada, descarte seguro</h3><p>Empresa licenciada. Todo entulho vai para descarte em local apropriado, como manda a lei.</p></div>
+      <div class="dif"><div class="ic"><svg viewBox="0 0 24 24"><path d="M2 10h20"/><path d="M4 10l2 9h12l2-9"/><path d="M3 10c3-4 15-4 18 0"/></svg></div><h3>Caçamba coberta, rua limpa</h3><p>Cobrimos a caçamba no local para o entulho não espalhar e não sujar a rua nem a vizinhança.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="estrada" aria-hidden="true">
+  <svg id="cena">
+    <!-- caçamba (coordenadas do caminhão) -->
+    <g id="gc">
+      <path d="M30 44 H182 L166 106 H46 Z" fill="#f5c518"/>
+      <path d="M182 44 L166 106 H154 L169 44 Z" fill="#d9a900"/>
+      <path d="M30 44 H182 L177.6 61 H34.4 Z" fill="#14874a"/>
+      <path d="M182 44 L177.6 61 H165 L169 44 Z" fill="#0e6b3a"/>
+      <path d="M62 46v13M98 46v13M134 46v13" stroke="#0e6b3a" stroke-width="2.2" stroke-linecap="round"/>
+      <rect x="26" y="40" width="160" height="7" rx="2.5" fill="#0c5a31"/>
+      <rect x="28" y="41" width="150" height="1.6" rx=".8" fill="#4cc283" opacity=".7"/>
+      <path d="M46 106 L44 99 H168 L166 106 Z" fill="#c99b00" opacity=".55"/>
+      <rect x="52" y="70" width="18" height="13" rx="1.5" fill="#14874a"/>
+      <path d="M61 72 L68.5 76.5 L61 81 L53.5 76.5 Z" fill="#f5c518"/>
+      <circle cx="61" cy="76.5" r="3" fill="#1f4fbf"/>
+      <text x="76" y="80" font-family="Archivo, Impact, sans-serif" font-weight="900" font-size="13" fill="#10201a">DEMOLEX</text>
+      <text x="76" y="92" font-family="Archivo, Impact, sans-serif" font-weight="800" font-size="8" fill="#10201a">(27) 99704-7039</text>
+      <path d="M27 41 Q106 27 185 41 Z" fill="#24372d"/>
+      <path d="M60 36 L62 41 M106 33.5 V41 M150 36 L148 41" stroke="#3d5548" stroke-width="1.5"/>
+      <circle cx="175.5" cy="55" r="2.6" fill="#0c5a31"/>
+    </g>
+    <line id="corr" stroke="#55605b" stroke-linecap="round"/>
+    <!-- caminhão -->
+    <g id="gt">
+      <circle class="fum" cx="12" cy="104" r="6" fill="#cfd5d2"/>
+      <circle class="fum" cx="12" cy="104" r="6" fill="#cfd5d2"/>
+      <circle class="fum" cx="12" cy="104" r="6" fill="#cfd5d2"/>
+      <g class="corpo">
+        <rect x="20" y="108" width="252" height="10" rx="3" fill="#2b2f2d"/>
+        <rect x="14" y="103" width="12" height="15" rx="3" fill="#3a3f3c"/>
+        <rect x="15" y="105" width="5" height="5" rx="1" fill="#ff5a4f"/>
+        <g id="arm">
+          <path d="M191 108 L207 108 L188 37 L178 39 Z" fill="#eef0ef"/>
+          <path d="M201 108 L207 108 L188 37 L184 38 Z" fill="#c9cfcc"/>
+          <path d="M200 106 L189 72" stroke="#7d8682" stroke-width="5" stroke-linecap="round"/>
+          <path d="M200 106 L194 88" stroke="#b8bfbb" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="183" cy="38" r="3.4" fill="#7d8682"/>
+        </g>
+        <path d="M210 112 V54 Q210 46 218 46 H254 Q264 46 270 56 L282 80 Q286 87 286 95 V112 Z" fill="#ffffff"/>
+        <path d="M210 99 H286 V112 H210 Z" fill="#dde2df"/>
+        <path d="M214 46 Q232 33 256 39 L258 46 Z" fill="#e6eae8"/>
+        <path d="M218 54 H252 Q259 54 263 61 L273 80 H218 Z" fill="#23435a"/>
+        <path d="M226 54 H234 L224 80 H218 V70 Z" fill="#fff" opacity=".22"/>
+        <path d="M263 61 L273 80 H266 L257 61 Z" fill="#fff" opacity=".12"/>
+        <rect x="215" y="51" width="47" height="58" rx="4" fill="none" stroke="#c5ccc8" stroke-width="1.4"/>
+        <rect x="250" y="86" width="9" height="3" rx="1.5" fill="#9aa39e"/>
+        <rect x="219" y="85" width="26" height="13" rx="3" fill="#14874a"/>
+        <path d="M223 88 H241 L239 95 H225 Z" fill="#f5c518"/>
+        <path d="M266 62 L272 62" stroke="#2b2f2d" stroke-width="2"/>
+        <rect x="271" y="56" width="5" height="17" rx="2.5" fill="#2b2f2d"/>
+        <rect x="278" y="94" width="9" height="7" rx="2.5" fill="#ffe07a"/>
+        <rect x="258" y="109" width="32" height="9" rx="3.5" fill="#3a3f3c"/>
+        <rect x="224" y="112" width="16" height="4" rx="1.5" fill="#8d9591"/>
+        <path d="M231 118 A19 19 0 0 1 269 118 Z" fill="#1c1f1e"/>
+        <path d="M52 118 A18 18 0 0 1 88 118 Z" fill="#1c1f1e"/>
+        <path d="M86 118 A18 18 0 0 1 122 118 Z" fill="#1c1f1e"/>
+      </g>
+      <g class="roda"><circle cx="70" cy="123" r="15" fill="#1b1d1c"/><circle cx="70" cy="123" r="8" fill="#cfd5d2"/><circle cx="70" cy="123" r="3" fill="#6b736f"/><path d="M70 116v14M63 123h14" stroke="#8d9591" stroke-width="1.6"/></g>
+      <g class="roda"><circle cx="104" cy="123" r="15" fill="#1b1d1c"/><circle cx="104" cy="123" r="8" fill="#cfd5d2"/><circle cx="104" cy="123" r="3" fill="#6b736f"/><path d="M104 116v14M97 123h14" stroke="#8d9591" stroke-width="1.6"/></g>
+      <g class="roda"><circle cx="250" cy="123" r="15" fill="#1b1d1c"/><circle cx="250" cy="123" r="8" fill="#cfd5d2"/><circle cx="250" cy="123" r="3" fill="#6b736f"/><path d="M250 116v14M243 123h14" stroke="#8d9591" stroke-width="1.6"/></g>
+    </g>
+  </svg>
+</div>
+
+<section class="band" id="como" aria-labelledby="t-como">
+  <div class="wrap">
+    <h2 id="t-como">Do primeiro “oi” à obra limpa</h2>
+    <p class="lead">Tudo pelo WhatsApp, sem cadastro e sem complicação.</p>
+    <div class="passos">
+      <div class="passo"><div class="n"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg></div><h3>Chame no WhatsApp</h3><p>Diga o bairro da obra e o que vai descartar. Em até 3 minutos você recebe o orçamento.</p></div>
+      <div class="passo"><div class="n"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><h3>Combine a entrega</h3><p>Escolha o dia. Entregamos de segunda a sexta, das 8h às 17h. Você precisa estar no local para receber.</p></div>
+      <div class="passo"><div class="n"><svg viewBox="0 0 24 24"><path d="M3 7h18l-3 12H6z"/><path d="M7 7l2-3h6l2 3"/></svg></div><h3>Encha em até 3 dias</h3><p>A caçamba fica com você até 3 dias. Pode encher até 10 cm acima da borda.</p></div>
+      <div class="passo"><div class="n"><svg viewBox="0 0 24 24"><path d="M1 16V6h13v10M14 9h4l3 4v3h-7"/><circle cx="6" cy="17.5" r="2"/><circle cx="17" cy="17.5" r="2"/></svg></div><h3>Nós retiramos</h3><p>Avise por mensagem com 2 horas de antecedência. Não precisa estar no local na retirada.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band precos" id="precos" aria-labelledby="t-precos">
+  <div class="wrap">
+    <h2 id="t-precos">Preço claro, sem surpresa</h2>
+    <p class="lead">Caçamba de 5 m³, tamanho único. O valor depende do tipo de material. E você só paga quando a caçamba chega, sem sinal.</p>
+    <div class="pgrid">
+      <div class="preco dest">
+        <span class="tit">Entulho limpo (alvenaria)</span>
+        <div class="val"><small>R$</small> 300</div>
+        <span class="por">por caçamba, até 3 dias</span>
+        <ul><li>Tijolo, bloco, concreto, reboco</li><li>Argamassa, cerâmica, piso, azulejo</li><li>Contrapiso e restos de alvenaria</li></ul>
+        <span class="espaco"></span>
+        <a class="btn verde zapbtn" href="#" data-msg="Olá! Quero uma caçamba para entulho limpo (alvenaria)."><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-zap"/></svg>Pedir agora</a>
+      </div>
+      <div class="preco">
+        <span class="tit">Material misturado</span>
+        <div class="val"><small>R$</small> 500</div>
+        <span class="por">por caçamba, até 3 dias</span>
+        <ul><li>Entulho junto com madeira ou poda</li><li>Plástico, papelão e restos da obra</li><li>Limpeza geral de terreno ou reforma</li></ul>
+        <span class="espaco"></span>
+        <a class="btn verde zapbtn" href="#" data-msg="Olá! Quero uma caçamba para material misturado."><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-zap"/></svg>Pedir agora</a>
+      </div>
+      <div class="extras">
+        <div><span>Dia extra com a caçamba</span><b>R$ 100/dia</b></div>
+        <div><span>Troca (tira a cheia, põe uma vazia)</span><b>R$ 300</b></div>
+        <div><span>4 caçambas ou mais</span><b>Preço especial</b></div>
+        <div><span>Pessoa física ou empresa</span><b>Mesmo preço</b></div>
+        <p class="pag">Pagamento na entrega por Pix, cartão, boleto ou TED. Nota fiscal para empresas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="t-pn">
+  <div class="wrap">
+    <h2 id="t-pn">O que pode ir na caçamba</h2>
+    <div class="pn">
+      <div class="lista sim"><h3><i>✓</i>Pode colocar</h3>
+        <ul><li>Entulho de obra e reforma: tijolo, bloco, concreto, reboco</li><li>Cerâmica, piso, azulejo e argamassa</li><li>Madeira, poda, plástico e papelão (preço de misturado)</li><li>Restos de gesso por cima do entulho</li></ul>
+        <p class="obs">Terra ou poda sozinhas também vão: chame no WhatsApp que nós passamos o orçamento.</p></div>
+      <div class="lista nao"><h3><i>✕</i>Não pode colocar</h3>
+        <ul><li>Graxa e óleo</li><li>Baterias</li><li>Material hospitalar</li><li>Produtos químicos, tóxicos e amianto</li></ul>
+        <p class="obs">Também não fazemos coleta de entulho ensacado ou solto, só com caçamba.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band galeria" id="fotos" aria-labelledby="t-fotos">
+  <div class="wrap">
+    <h2 id="t-fotos">Caçamba de verdade, do nosso pátio para a sua obra</h2>
+    <p class="lead">Nada de foto de banco de imagem: esse é o nosso equipamento, no nosso galpão em Cariacica.</p>
+    <div class="gal">
+      <img src="img/foto2.webp" alt="Caçambas da Demolex empilhadas no galpão" loading="lazy" width="1050" height="1400">
+      <img src="img/foto3.webp" alt="Galpão coberto com várias caçambas verde e amarelo" loading="lazy" width="896" height="1200">
+      <img src="img/foto5.webp" alt="Caminhão da Demolex ao lado de uma caçamba" loading="lazy" width="1050" height="1400">
+      <img class="pano" src="img/foto4.webp" alt="Sede da Demolex com caçamba em frente ao galpão" loading="lazy" width="1400" height="400">
+    </div>
+  </div>
+</section>
+
+<section class="band" id="avaliacoes" aria-labelledby="t-av">
+  <div class="wrap">
+    <div class="topo-av">
+      <div><h2 id="t-av">Quem já alugou, indica</h2><p class="lead">Avaliações reais de clientes no Google.</p></div>
+      <div class="nota"><b>5,0</b><div><div class="est" aria-label="5 estrelas">★★★★★</div><span>11 avaliações no Google</span></div></div>
+    </div>
+    <div class="avs" id="avs"></div>
+  </div>
+</section>
+
+<section class="band" style="background:var(--bg2)" aria-labelledby="t-faq">
+  <div class="wrap">
+    <h2 id="t-faq">Dúvidas que todo mundo tem</h2>
+    <div class="faq">
+      <div><h3>Preciso de autorização da prefeitura?</h3><p>Não. A caçamba pode ficar na rua, desde que em local adequado: fora da calçada e sem ficar com metade em cima dela.</p></div>
+      <div><h3>Em quanto tempo a caçamba chega?</h3><p>Dependendo do bairro, no mesmo dia. Quando é mais longe, no dia seguinte. Nós confirmamos o dia pelo WhatsApp.</p></div>
+      <div><h3>Preciso pagar adiantado?</h3><p>Não. Você paga só na entrega da caçamba, sem sinal: Pix, cartão, boleto ou TED.</p></div>
+      <div><h3>Atende sábado e domingo?</h3><p>Entregas e retiradas são de segunda a sexta, das 8h às 17h. Pode mandar mensagem a qualquer hora que nós já agendamos.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band local" id="local" aria-labelledby="t-local">
+  <div class="wrap">
+    <div>
+      <h2 id="t-local">Onde ficam as nossas caçambas</h2>
+      <p class="lead">Nosso pátio fica em Alzira Ramos, Cariacica. Daqui saem as entregas para Cariacica, Vila Velha e Viana.</p>
+      <div class="info">
+        <div><h3>Endereço</h3><address>R. S, 37, Alzira Ramos<br>Cariacica/ES, 29141-129</address></div>
+        <div><h3>Entregas e retiradas</h3>
+          <div class="horas"><span>Segunda a sexta</span><b>08h às 17h</b><span>Sábado e domingo</span><span class="fe">Fechado</span></div>
+          <div class="agora" id="agora"><i></i><span>Atendimento pelo WhatsApp</span></div>
+        </div>
+        <div><h3>WhatsApp</h3><address><a class="zapbtn" href="#" data-msg="Olá! Vim pelo site.">(27) 99704-7039</a></address></div>
+      </div>
+    </div>
+    <div class="mapa">
+      <img src="img/mapa.webp" alt="Mapa da região de Alzira Ramos, Cariacica, com a localização da Demolex" loading="lazy" width="1100" height="760">
+      <div class="pino"><span>Demolex Entulhos</span><svg viewBox="0 0 40 50" aria-hidden="true"><path d="M20 49C20 49 37 30 37 18A17 17 0 0 0 3 18C3 30 20 49 20 49Z" fill="#0e6b3a"/><circle cx="20" cy="18" r="7" fill="#f5c518"/></svg></div>
+      <a class="btn rota" href="https://www.google.com/maps/dir/?api=1&amp;destination=-20.3812202,-40.3769136" target="_blank" rel="noopener">Como chegar</a>
+      <small>© OpenStreetMap</small>
+      <iframe id="gmap" title="Mapa da Demolex Entulhos no Google Maps" src="https://www.google.com/maps?q=Demolex+Entulhos,+R.+S,+37+-+Alzira+Ramos,+Cariacica+-+ES,+29141-129&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<section class="band final" aria-labelledby="t-final">
+  <div class="wrap">
+    <h2 id="t-final">Sua obra merece uma caçamba que chega certo.</h2>
+    <p>Mande uma mensagem agora com o bairro e o tipo de entulho. Em até 3 minutos você recebe o orçamento.</p>
+    <a class="btn zapbtn" href="#" data-msg="Olá! Quero alugar uma caçamba. Pode me passar o valor?"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-zap"/></svg>Chamar no WhatsApp</a>
+    <div class="resp">(27) 99704-7039 · Cariacica, Vila Velha e Viana</div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="logo" href="#topo" style="color:#fff"><svg viewBox="0 0 38 30" width="38" height="30" aria-hidden="true"><path d="M2 6h34l-5 20H7z" fill="#f5c518"/><path d="M2 6h34l-1.6 6.5H3.6z" fill="#1a8a4c"/></svg><div><b>DEMOLEX</b><small>Entulhos</small></div></a>
+      <p style="margin-top:14px">Aluguel de caçamba de entulho de 5 m³. Empresa licenciada, com descarte em local apropriado.</p>
+    </div>
+    <div><h4>Endereço</h4><p>R. S, 37, Alzira Ramos<br>Cariacica/ES, 29141-129</p><p style="margin-top:6px"><a href="https://www.google.com/maps/place/Demolex+Entulhos/@-20.3812202,-40.3769136,17z">Ver no Google Maps</a></p></div>
+    <div><h4>Contato</h4><p><a class="zapbtn" href="#" data-msg="Olá! Vim pelo site.">(27) 99704-7039</a></p><p style="margin-top:6px"><a href="https://www.instagram.com/demolex_entulhos/">@demolex_entulhos</a></p></div>
+    <div><h4>Entregas e retiradas</h4><p>Segunda a sexta<br>8h às 17h</p></div>
+  </div>
+  <div class="base">© 2026 Demolex Entulhos LTDA · Cariacica/ES. Todos os direitos reservados.</div>
+</footer>
+
+<a class="zap zapbtn" href="#" data-msg="Olá! Quero alugar uma caçamba." aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24"><use href="#i-zap"/></svg></a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-zap" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.06c-.24.68-1.42 1.3-1.95 1.35-.5.05-.97.23-3.27-.68-2.77-1.09-4.52-3.92-4.66-4.1-.13-.18-1.11-1.48-1.11-2.82 0-1.34.7-2 .95-2.28.25-.27.54-.34.72-.34l.52.01c.17.01.39-.06.61.47.24.56.79 1.93.86 2.07.07.14.11.3.02.48-.09.18-.14.3-.27.46-.14.16-.29.36-.41.48-.14.14-.28.29-.12.56.16.27.71 1.17 1.52 1.9 1.05.93 1.93 1.22 2.2 1.36.27.14.43.11.59-.07.16-.18.68-.79.86-1.06.18-.27.36-.23.61-.14.25.09 1.59.75 1.86.89.27.14.45.2.52.32.07.11.07.66-.17 1.34z"/></symbol>
+</svg>
+
+<script>
+{
+  const FONE = '5527997047039';
+  for (const a of document.querySelectorAll('.zapbtn')) {
+    a.href = 'https://wa.me/' + FONE + '?text=' + encodeURIComponent(a.dataset.msg || 'Olá!');
+    a.target = '_blank';
+    a.rel = 'noopener';
+  }
+
+
+  // ===== caminhão: entrega e recolhe a caçamba em ciclo =====
+  const sv = document.getElementById('cena'), gt = document.getElementById('gt'), gc = document.getElementById('gc'),
+        arm = document.getElementById('arm'), corr = document.getElementById('corr');
+  let W = 0, H = 0, k = .6, G = 0;
+  let X = -400, Xd = 0, a = 0, p = 0, att = true, mov = false;
+  const ease = t => t < .5 ? 2*t*t : 1 - ((-2*t + 2)**2)/2, eOut = t => 1 - (1 - t)**2, eIn = t => t*t;
+  function medir() {
+    W = sv.clientWidth; H = sv.clientHeight;
+    sv.setAttribute('viewBox', `0 0 ${W} ${H}`);
+    k = Math.min(200, Math.max(150, W * .14)) / 300;
+    G = H - 9;
+  }
+  function desenhar() {
+    const y0 = G - 138*k, base = att ? X : Xd;
+    const dx = -130*p, dy = 32*p - 34*Math.sin(Math.PI*p);
+    gt.setAttribute('transform', `translate(${X} ${y0}) scale(${k})`);
+    arm.setAttribute('transform', `rotate(${a} 199 108)`);
+    gc.setAttribute('transform', `translate(${base + dx*k} ${y0 + dy*k}) scale(${k})`);
+    const r = a*Math.PI/180, tx = 199 - 16*Math.cos(r) + 70*Math.sin(r), ty = 108 - 16*Math.sin(r) - 70*Math.cos(r);
+    corr.setAttribute('x1', X + tx*k); corr.setAttribute('y1', y0 + ty*k);
+    corr.setAttribute('x2', base + (175.5 + dx)*k); corr.setAttribute('y2', y0 + (55 + dy)*k);
+    corr.setAttribute('stroke-width', 1.8*k*1.4); corr.setAttribute('stroke-dasharray', `${2.2*k*1.4} ${1.6*k*1.4}`);
+    corr.style.display = att ? '' : 'none';
+    sv.classList.toggle('mov', mov);
+  }
+  function roteiro() {
+    const xs = Math.min(W*.86 + 24*k, W - 296*k - 14), x0 = -300*k - 30, xe = W + 30, v = 190;
+    const ida = (xs - x0)/v*1.3, volta = (xe - xs)/v*1.3;
+    return [
+      [ida,  t => { att = true; p = 0; a = 0; mov = true; X = x0 + (xs - x0)*eOut(t); }],
+      [.5,   () => { mov = false; }],
+      [2.4,  t => { p = ease(t); a = -80*p; }],
+      [.3,   () => {}],
+      [.9,   t => { att = false; Xd = xs; a = -80*(1 - ease(t)); }],
+      [volta,t => { mov = true; X = xs + (xe - xs)*eIn(t); }],
+      [1.2,  () => { mov = false; }],
+      [ida,  t => { mov = true; X = x0 + (xs - x0)*eOut(t); }],
+      [.5,   () => { mov = false; }],
+      [.9,   t => { att = true; p = 1; a = -80*ease(t); }],
+      [2.4,  t => { p = 1 - ease(t); a = -80*p; }],
+      [.3,   () => {}],
+      [volta,t => { mov = true; X = xs + (xe - xs)*eIn(t); }],
+      [1.2,  () => { mov = false; }]
+    ];
+  }
+  medir();
+  const roCena = new ResizeObserver(medir); roCena.observe(sv);
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    X = W*.35; desenhar();
+  } else {
+    let fases = roteiro(), i = 0, t0 = performance.now();
+    const passo = now => {
+      let el = (now - t0)/1000;
+      while (el >= fases[i][0]) {
+        fases[i][1](1); el -= fases[i][0]; t0 += fases[i][0]*1000;
+        if (++i >= fases.length) { i = 0; fases = roteiro(); }
+      }
+      fases[i][1](el/fases[i][0]);
+      desenhar();
+      requestAnimationFrame(passo);
+    };
+    requestAnimationFrame(passo);
+  }
+
+  // Google Maps: se o ambiente bloquear o iframe, fica o mapa de reserva
+  document.addEventListener('securitypolicyviolation', e => {
+    if (/frame/.test(e.violatedDirective) && /google/.test(e.blockedURI)) document.getElementById('gmap')?.remove();
+  });
+
+  // aberto agora? (horário de Brasília)
+  {
+    const ag = document.getElementById('agora');
+    const f = new Intl.DateTimeFormat('en-US', {timeZone:'America/Sao_Paulo', weekday:'short', hour:'numeric', minute:'numeric', hour12:false}).formatToParts(new Date());
+    const g = t => f.find(x => x.type === t)?.value;
+    const dia = g('weekday'), h = +g('hour') % 24 + (+g('minute'))/60;
+    const aberto = !['Sat','Sun'].includes(dia) && h >= 8 && h < 17;
+    ag.classList.toggle('on', aberto);
+    ag.querySelector('span').textContent = aberto ? 'Aberto agora' : 'Fechado agora · deixe sua mensagem no WhatsApp';
+  }
+  const avaliacoes = [
+    ['Ana Clara Matias Ferreira', 'Trabalho impecável, é a melhor empresa de entulhos da região!'],
+    ['Aldair Bernardes', 'Empresa de altíssimo padrão e responsabilidade com o cliente, gostei do trabalho e atenção que tiveram comigo, indico os trabalhos da Demolex.'],
+    ['Leiliane Souza', 'Empresa confiável, compromisso no trabalho, descarte consciente, super indico!'],
+    ['Eliadia Silva', 'Excelentes profissionais e ágil nos atendimentos.'],
+    ['Hellen Maarshet', 'Profissionais capacitados, empresa séria! Nota 10.'],
+    ['Distribuidora Setiba', 'Serviço rápido e de qualidade.']
+  ];
+  const esc = s => s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  document.getElementById('avs').innerHTML = avaliacoes.map(([n, t]) =>
+    `<div class="av"><div class="est" aria-label="5 estrelas">★★★★★</div><q>${esc(t)}</q><div class="quem"><i>${esc(n[0])}</i><div><b>${esc(n)}</b><span>Avaliação no Google</span></div></div></div>`
+  ).join('');
+}
+</script>
+</body>
+</html>
